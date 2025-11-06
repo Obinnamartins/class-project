@@ -1,0 +1,41 @@
+
+      HTML AND CSS QUESTIONS
+
+What is the difference between HTML
+
+What are semantic HTML elements?
+
+How can you create a responsive design using CSS?
+
+Can you explain the CSS box model?
+
+Break down the components: content, padding, border, and margin.
+
+How do you center a block element horizontally using CSS?
+
+What is the difference between class selectors and ID selectors in CSS?
+
+How can you include external CSS in an HTML document?
+
+Describe the methods to link CSS files. 
+
+What are the different types of lists in HTML?
+
+Explain ordered, unordered, and definition lists, providing examples.
+
+How can you apply multiple classes to a single HTML element?
+
+Discuss the syntax and implications of using multiple classes.
+
+What is the difference between inline, block level element 
+.
+What is the significance of the alt attribute in the <img> tag?
+
+How do CSS transitions work?
+
+Provide an example of a simple transition effect.
+
+How can you create a dropdown menu using HTML and CSS?
+
+Describe the structure and styling needed for a basic dropdown.
+
